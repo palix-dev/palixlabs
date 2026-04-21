@@ -1,0 +1,43 @@
+{
+  "appId": "ma.palixlabs.app",
+  "productName": "PalixLabs",
+  "copyright": "Copyright © 2026 PalixLabs",
+  "directories": {
+    "output": "release",
+    "buildResources": "build"
+  },
+  "files": [
+    "dist/**/*",
+    "dist-electron/**/*",
+    "package.json"
+  ],
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "publisherName": "Soulaiman"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowElevation": true,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "PalixLabs"
+  },
+  "mac": {
+    "target": ["dmg"],
+    "category": "public.app-category.business"
+  },
+  "publish": [
+    {
+      "provider": "github",
+      "owner": "palix-dev",
+      "repo": "palixlabs",
+      "releaseType": "release"
+    }
+  ]
+}
